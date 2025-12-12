@@ -1,0 +1,98 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+    font-family: 'Poppins', sans-serif; 
+}
+body{
+    background-color: #47185c;
+}
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100%;
+    background-color: #47185c;
+    
+}
+.box{
+    background-color: white;
+    width: 400px;
+    padding: 20px;
+
+   
+
+}
+
+.upper{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.upper h1{
+    font-size: 32px;
+    font-weight: 400;
+    line-height: 32px;
+    
+}
+form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+
+
+}
+form input{
+    width: 100%;
+    height: 40px;
+    padding: 10px 15px;
+
+}
+form button{
+        width: 100%;
+    height: 40px;
+    padding: 10px 15px;
+    background-color: #47185c;
+    border: none;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    opacity: 0.9;
+    transition: 0.3s ease-in-out;
+
+}
+form button:hover{
+    opacity: 1;
+}
+form button:active{
+    opacity: 0.8;
+}
+
+form input:focus-visible{
+    border: 1px solid #47185c;
+}
+
+.qrcontainer{
+    border: 1px solid #47185c ;
+    display: flex ;
+    justify-content: center;
+    align-items: center;
+    display: none;
+
+}
+
+.qrcontainer img{
+   height: 150px;
+   padding: 10px;
+}
+.qrcontainer.show{
+    display: flex;
+}
