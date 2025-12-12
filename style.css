@@ -105,3 +105,12 @@ form input:focus-visible{
     }
 }
     
+@media (max-width: 450px) {
+  .upper{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+}
+}
+    
